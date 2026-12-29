@@ -1,0 +1,12 @@
+{
+  "name": "gamecanvas-documentation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GameCanvas public user manual",
+  "scripts": {
+    "manual:pdf": "node create-user-manual-pdf.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
